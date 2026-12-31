@@ -1,0 +1,61 @@
+:root {
+  /* Core FileSure Financial SaaS Palette */
+  --color-primary: #174c46;
+  --color-primary-hover: #113b36;
+  --color-primary-soft: #e9f2f0;
+  --color-ink: #172b35;
+
+  --color-bg: #f7f9f7;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f1f5f2;
+  --color-border: #dce4df;
+  --color-border-strong: #c5d1ca;
+
+  --color-text-primary: #172b35;
+  --color-text-secondary: #435660;
+  --color-text-muted: #667881;
+
+  /* Semantic Performance & Data Quality Tones */
+  --color-positive: #1f6e58;
+  --color-positive-soft: #eaf5f0;
+  --color-positive-border: #b8dccb;
+
+  --color-negative: #b33a3a;
+  --color-negative-soft: #fdf1f1;
+  --color-negative-border: #efc7c7;
+
+  --color-warning: #b46914;
+  --color-warning-soft: #fef7eb;
+  --color-warning-border: #f2d7aa;
+
+  --color-info: #285673;
+  --color-info-soft: #eef4f8;
+  --color-info-border: #c6dbe7;
+
+  /* Typography */
+  --font-display: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --header-height: 68px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Radii & Elevation */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --shadow-xs: 0 1px 2px rgba(23, 43, 53, 0.04);
+  --shadow-sm: 0 2px 6px rgba(23, 43, 53, 0.05);
+  --shadow-md: 0 8px 24px rgba(23, 43, 53, 0.07);
+}
